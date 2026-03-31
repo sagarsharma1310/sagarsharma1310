@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👋 Hi, I'm Sagar Sharma
 
-<!--
-**sagarsharma1310/sagarsharma1310** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-year B.Tech CSE student  
+💻 Interested in programming and problem-solving  
+📚 Currently learning core computer science concepts  
+🚀 Exploring technology and building skills step by step  
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- C++
+- Java (Basics)
+- SQL (Basics)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Goals
+- Improve coding skills
+- Learn new technologies
+- Build useful projects
+
+## 📫 Connect with me
+- LinkedIn: (add your link)
